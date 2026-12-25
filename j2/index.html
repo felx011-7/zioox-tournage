@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Jour 2 : 4 vidéos à tourner</title>
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(../police/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(../police/dm-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+:root{--encre:#1B1F4A;--texte:#43476F;--orange:#FF7A2E;--trait:#DADCEB;--lilas:#ECE7FF;--violet:#5B3FE0;--vert:#1E7A5C;--menthe:#DDF5EC}
+*{box-sizing:border-box;margin:0}
+html{background:#fff;color:var(--encre);font:500 18px/1.5 "DM Sans",system-ui,sans-serif;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+a{color:inherit;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.large{max-width:1040px;margin-inline:auto;padding-inline:20px}
+
+.tete{background:var(--orange);color:var(--encre);padding:34px 0 30px}
+.tete h1{font-size:clamp(68px,19vw,150px);line-height:.86;letter-spacing:-.055em}
+.tete p{font-size:20px;margin-top:16px;max-width:34ch}
+
+.suivi{position:sticky;top:0;z-index:5;background:var(--encre);color:#fff}
+.suivi .large{display:flex;align-items:center;gap:16px;min-height:56px}
+.suivi p{font-weight:700;white-space:nowrap}
+.suivi nav{display:flex;gap:6px;flex:1}
+.suivi a{flex:1;display:grid;place-items:center;min-height:36px;border-radius:8px;background:#343964;text-decoration:none;font-weight:700}
+.suivi a.ok{background:#8FE3C4;color:var(--encre)}
+
+.avant{display:grid;gap:44px;padding-block:44px 52px}
+.avant h2,.fin h2{font-size:34px;margin-bottom:16px}
+.avant ul{padding-left:1.1em}
+.avant li+li{margin-top:6px}
+.zx{display:inline-flex;align-items:center;min-height:52px;padding:8px 22px;margin-top:22px;border:0;border-radius:14px;background:var(--encre);color:#fff;font-weight:700;text-decoration:none}
+.petit{font-size:16px;color:var(--texte);margin-top:12px;max-width:46ch}
+.regles{list-style:none;padding:0!important}
+.regles li{padding:14px 0;border-top:2px solid var(--trait)}
+.regles li:last-child{border-bottom:2px solid var(--trait)}
+.regles b{display:block;font-size:20px;line-height:1.3}
+.regles span{color:var(--texte)}
+
+.video{border-top:10px solid var(--encre);padding-block:32px 60px;scroll-margin-top:56px}
+.video h2{font-size:clamp(34px,8.6vw,54px)}
+.video h2 span{color:var(--orange);margin-right:.12em}
+.meta{margin-top:10px;font-weight:700;color:var(--texte)}
+.corps{display:grid;gap:30px;margin-top:26px}
+.orig iframe{display:block;width:100%;max-width:340px;border:0;border-radius:16px;background:#EEF0F8}
+.tt iframe{aspect-ratio:9/16}.ig iframe{height:640px}
+.orig a{display:inline-block;padding:12px 0;font-weight:700}
+.orig p{color:var(--texte);max-width:46ch}
+.faire h3{font-size:25px;margin-bottom:14px}
+.faire ol{padding:0;list-style:none;counter-reset:n}
+.faire ol>li{counter-increment:n;position:relative;padding:0 0 18px 46px;max-width:62ch}
+.faire ol>li::before{content:counter(n);position:absolute;left:0;top:-1px;width:31px;height:31px;border-radius:50%;background:var(--encre);color:#fff;display:grid;place-items:center;font-weight:700;font-size:16px}
+.faire ul{padding-left:1.1em;margin-top:6px}
+.faire q{font-weight:700;quotes:"«\a0" "\a0»"}.faire q:lang(en){quotes:"“" "”"}
+.coms{background:var(--lilas);border-radius:14px;padding:16px 18px;margin:6px 0 30px;max-width:62ch}
+.txt{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:32px}
+.txt p{flex:1 1 260px;font:800 25px/1.2 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em}
+.cop{min-height:46px;padding:6px 18px;border:2px solid var(--encre);border-radius:12px;background:#fff;font-weight:700}
+.cop.bas{min-height:36px;padding:2px 12px;font-size:16px;margin-left:4px}
+.cases{border:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px}
+.cases legend{font:800 25px/1.1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.03em;padding:0;margin-bottom:14px}
+.cases label{display:flex;align-items:center;gap:12px;min-height:62px;padding:10px 14px;border:2px solid var(--encre);border-radius:14px;font-weight:700;cursor:pointer;line-height:1.2}
+.cases input{appearance:none;flex:none;width:30px;height:30px;margin:0;border:2.5px solid var(--encre);border-radius:8px;background:#fff;display:grid;place-items:center;cursor:pointer}
+.cases input:checked{background:var(--vert);border-color:var(--vert)}
+.cases input:checked::after{content:"";width:8px;height:15px;border:solid #fff;border-width:0 3.5px 3.5px 0;transform:translateY(-2px) rotate(45deg)}
+.cases label:has(:checked){background:var(--menthe);border-color:var(--vert)}
+
+.fin{background:var(--lilas);padding-block:44px 64px}
+.fin p{max-width:50ch}
+@media(min-width:800px){
+ .avant{grid-template-columns:1fr 1.35fr;gap:64px}
+ .corps{grid-template-columns:340px 1fr;gap:56px}
+ .orig>div{position:sticky;top:80px}
+ .cases{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="tete"><div class="large">
+  <h1>Jour 2</h1>
+  <p>4 vidéos à tourner, environ 2 h 30 en tout. Les 2 premières en français, les 2 autres en anglais.</p>
+</div></header>
+
+<div class="suivi"><div class="large"><p id="nb" role="status">0 postée sur 4</p>
+  <nav aria-label="Aller à une vidéo"><a href="#v1" aria-label="Vidéo 5">5</a><a href="#v2" aria-label="Vidéo 6">6</a><a href="#v3" aria-label="Vidéo 7">7</a><a href="#v4" aria-label="Vidéo 8">8</a></nav></div></div>
+
+<main>
+<div class="large avant">
+  <section><h2>À préparer</h2>
+    <ul><li>Un ordi</li><li>2 téléphones : un qui filme, un pour appeler</li><li>Un pote au bout du fil</li><li>Quelqu'un de drôle avec toi (ta grand-mère, ton cousin)</li><li>Une veste, un cahier et un stylo</li></ul>
+    <a class="zx" href="https://zioox.fr/pub" target="_blank" rel="noopener">Ouvrir Zioox</a>
+    <p class="petit">Connecte-toi avec Google. Si tu retombes sur la page d'accueil, demande-moi de t'ouvrir l'accès.</p>
+  </section>
+  <section><h2>Les règles</h2>
+    <ul class="regles">
+      <li><b>Colle à l'originale.</b><span>Même texte, mêmes gestes, mêmes gags.</span></li>
+      <li><b>Joue un perso surexcité.</b><span>Du début à la fin. Un peu plus calme quand tu montres Zioox, mais toujours dans le rôle.</span></li>
+      <li><b>Montre Zioox 2 secondes, l'air de rien.</b><span>Jamais comme une démo.</span></li>
+      <li><b>N'écris jamais « Zioox » dans le texte de la vidéo.</b><span>On le voit juste à l'écran.</span></li>
+      <li><b>Lis les commentaires les plus likés de l'originale.</b><span>Reprends ce qui a fait rire les gens.</span></li>
+    </ul>
+  </section>
+</div>
+
+<section class="video" id="v1"><div class="large">
+  <h2><span>5</span> Le coach de vente qui réagit</h2><p class="meta">En français, environ 45 min</p>
+  <div class="corps">
+    <div class="orig ig"><div><iframe loading="lazy" src="https://www.instagram.com/p/DhUOQi1tkfd/embed/" title="Vidéo originale, numéro 5" allow="fullscreen; encrypted-media" allowfullscreen scrolling="no"></iframe>
+      <a href="https://www.instagram.com/p/DhUOQi1tkfd/" target="_blank" rel="noopener">Ouvrir l'originale sur Instagram (2,1 M de vues)</a>
+      <p>En bas, une petite fille vend de la limonade. En haut, un coach de vente met pause et critique tout, comme si c'était une vraie commerciale.</p></div></div>
+    <div class="faire"><h3>Ce que tu filmes</h3><ol>
+      <li>Prends quelqu'un de drôle (ta grand-mère, ton cousin). Il va vendre de la limonade à Gérard :
+        <ul><li>Ouvre <a href="https://zioox.fr/pub" target="_blank" rel="noopener">zioox.fr/pub</a> sur l'ordi. À « Tu vends quoi ? », choisis « Autre chose » et écris : <b>de la limonade</b></li><li>Finis les questions, choisis Gérard, niveau « Normal », et touche « Appeler Gérard ».</li><li>Filme tout l'appel.</li></ul></li>
+      <li>Filme-toi en veste, en mode grand coach de vente américain, beaucoup trop sérieux. Reste dans le perso du début à la fin.</li>
+      <li>Reprends les reproches de l'originale en français. Mets pause à chaque phrase, genre : <q>Catastrophique. Elle répond, et elle repose même pas de question.</q></li>
+      <li>Au milieu, dis genre : <q>Bon, au moins elle s'entraîne avec une IA.</q> Et montre l'écran de Zioox 2 secondes.</li>
+      <li>Finis sur un reproche débile, comme lui, genre : <q>Et en plus elle a même pas de SIRET.</q></li>
+      <li>Au montage : toi en haut, l'appel en bas.</li></ol>
+      <p class="coms"><b>Dans les commentaires :</b> ça blague sur les 3 ans d'expérience de la petite. Refais-la avec l'âge de ta grand-mère, genre : <q>78 ans d'expérience pour ça ?</q></p>
+      <h3>Le texte à mettre sur la vidéo</h3><div class="txt"><p>un coach de vente réagit à ma grand-mère 💀</p><button class="cop" data-t="un coach de vente réagit à ma grand-mère 💀">Copier</button></div>
+      <fieldset class="cases" data-v="1"></fieldset></div>
+  </div></div></section>
+
+<section class="video" id="v2"><div class="large">
+  <h2><span>6</span> Il vend le site avant de l'avoir fait</h2><p class="meta">En français, environ 40 min</p>
+  <div class="corps">
+    <div class="orig ig"><div><iframe loading="lazy" src="https://www.instagram.com/p/DW437NLjadH/embed/" title="Vidéo originale, numéro 6" allow="fullscreen; encrypted-media" allowfullscreen scrolling="no"></iframe>
+      <a href="https://www.instagram.com/p/DW437NLjadH/" target="_blank" rel="noopener">Ouvrir l'originale sur Instagram (106 000 vues)</a>
+      <p>Il appelle un café et dit que le nouveau site est déjà prêt. La patronne veut le voir tout de suite. Il ne l'a pas. Il gagne 30 minutes, puis il court le faire.</p></div></div>
+    <div class="faire"><h3>Ce que tu filmes</h3><ol>
+      <li>Un pote joue le patron d'un café, sur haut-parleur. Avant d'appeler, ouvre <a href="https://zioox.fr/app" target="_blank" rel="noopener">Zioox</a> sur l'ordi devant toi :
+        <ul><li>Touche « J'appelle un vrai client ».</li><li>Dans « Ce que tu vends, et à qui », écris : <b>un site web pour un café, gagner 30 minutes</b> <button class="cop bas" data-t="un site web pour un café, gagner 30 minutes">Copier</button></li><li>Dans Options, coche « Écouter aussi le client ».</li><li>Touche « Lancer le souffleur ».</li></ul></li>
+      <li>Appelle et reprends le texte de l'originale en français.</li>
+      <li>Quand ton pote dit genre : <q>Bah si vous l'avez déjà, montrez-le-moi maintenant</q>, tourne-toi vers la caméra, en panique totale. Affiche « je l'ai pas 💀 ».</li>
+      <li>Montre l'ordi avec Zioox 2 secondes, tapote dessus, fais « chut », puis lis ce qu'il te dit de répondre.</li>
+      <li>Tu obtiens 30 minutes. Affiche « RDV pris ✅ », raccroche et dis genre : <q>Bon. J'ai rien commencé du tout.</q> Mets-toi une baffe et cours faire le site.</li>
+      <li>Au montage, commence la vidéo par 2 secondes de la fin de l'appel, comme lui.</li></ol>
+      <p class="coms"><b>Dans les commentaires :</b> tout le monde demande comment il envoie le site après. Finis par : <q>Partie 2 si vous voulez voir la suite.</q></p>
+      <h3>Le texte à mettre sur la vidéo</h3><div class="txt"><p>je vends des sites avant de les avoir faits…</p><button class="cop" data-t="je vends des sites avant de les avoir faits…">Copier</button></div>
+      <fieldset class="cases" data-v="2"></fieldset></div>
+  </div></div></section>
+
+<section class="video" id="v3"><div class="large">
+  <h2><span>7</span> « Vous devez voir ça »</h2><p class="meta">En anglais, environ 30 min</p>
+  <div class="corps">
+    <div class="orig ig"><div><iframe loading="lazy" src="https://www.instagram.com/p/DaTlyyiIRjl/embed/" title="Vidéo originale, numéro 7" allow="fullscreen; encrypted-media" allowfullscreen scrolling="no"></iframe>
+      <a href="https://www.instagram.com/p/DaTlyyiIRjl/" target="_blank" rel="noopener">Ouvrir l'originale sur Instagram (14 000 vues)</a>
+      <p>Il se retourne vers la caméra, choqué par ce qu'il vient de trouver. Puis il filme son ordi et montre l'outil avec le doigt.</p></div></div>
+    <div class="faire"><h3>Ce que tu filmes</h3><ol>
+      <li>Refais le même début : tu fixes l'ordi, tu cries <q lang="en">WHAT?!</q> et tu te retournes d'un coup vers la caméra. Surexcité.</li>
+      <li>Dis genre : <q lang="en">You guys have to see this. I just got destroyed by an AI named Gerard.</q></li>
+      <li>Filme ton ordi et montre avec le doigt. Ouvre <a href="https://zioox.fr/app?l=en" target="_blank" rel="noopener">Zioox en anglais</a>, choisis Gerard, niveau « Brutal », et touche « Call Gerard ». Laisse-le te démonter 10 secondes.</li>
+      <li>Reviens sur ta tête, choqué. Mets-toi une baffe, dis <q lang="en">Again.</q> et rappelle.</li></ol>
+      <p class="coms"><b>Dans les commentaires :</b> presque que des gens qui écrivent « P », parce qu'il promet d'envoyer son prompt. Finis pareil : <q lang="en">Comment GERARD and I'll send it to you.</q> Et envoie vraiment le lien zioox.fr à ceux qui commentent.</p>
+      <h3>Le texte à mettre sur la vidéo</h3><div class="txt"><p lang="en">did this just kill sales training?! 🤯</p><button class="cop" data-t="did this just kill sales training?! 🤯">Copier</button></div>
+      <fieldset class="cases" data-v="3"></fieldset></div>
+  </div></div></section>
+
+<section class="video" id="v4"><div class="large">
+  <h2><span>8</span> Le premier cold call</h2><p class="meta">En anglais, environ 30 min</p>
+  <div class="corps">
+    <div class="orig tt"><div><iframe loading="lazy" src="https://www.tiktok.com/player/v1/7585375629948882206?rel=0" title="Vidéo originale, numéro 8" allow="fullscreen; encrypted-media" allowfullscreen></iframe>
+      <a href="https://www.tiktok.com/@cashlaflesch/video/7585375629948882206" target="_blank" rel="noopener">Ouvrir l'originale sur TikTok (565 000 vues)</a>
+      <p>C'est son premier cold call, il est tout content. Le client l'engueule, et lui répond toujours aussi gentiment.</p></div></div>
+    <div class="faire"><h3>Ce que tu filmes</h3><ol>
+      <li>Grand sourire beaucoup trop content, un cahier, un stylo. Un seul plan.</li>
+      <li>Un pote joue James, déjà énervé, sur haut-parleur. Reprends le texte de l'originale en anglais.</li>
+      <li>À chaque fois qu'il t'engueule, réponds juste <q lang="en">Got it, I hear you</q>, avec exactement le même sourire.</li>
+      <li>Il raccroche. Ne bouge plus pendant 2 secondes, puis le sourire tombe.</li>
+      <li>Montre ton tel avec Zioox 2 secondes et dis : <q lang="en">Okay, this time I'm asking the AI.</q></li>
+      <li>Rappelle : <q lang="en">Hey James, I think we got disconnected.</q> Et coupe là.</li></ol>
+      <p class="coms"><b>Ce que les commentaires ont aimé :</b> son <q lang="en">Got it, I hear you</q>, et l'idée de rappeler en disant que ça a coupé. Joue bien ces 2 moments.</p>
+      <h3>Le texte à mettre sur la vidéo</h3><div class="txt"><p lang="en">first time cold calling, super excited 😁</p><button class="cop" data-t="first time cold calling, super excited 😁">Copier</button></div>
+      <fieldset class="cases" data-v="4"></fieldset></div>
+  </div></div></section>
+
+</main>
+
+<footer class="fin"><div class="large"><h2>Tu as avancé ?</h2>
+  <p>Tes cases restent cochées sur cet appareil. Moi, je ne les vois pas : envoie-moi où tu en es avec ce bouton.</p>
+  <button class="zx" id="envoi">Envoyer mon avancement</button><p class="petit" id="msg" role="status"></p></div></footer>
+
+<script>
+const ETAPES = ["Originale regardée", "Filmée", "Montée", "Postée"], TITRES = ["Le coach de vente", "Il vend le site avant de l'avoir fait", "Vous devez voir ça", "Le premier cold call"];
+let etat = {}; try { etat = JSON.parse(localStorage.getItem("j2") || "{}") || {}; } catch {}
+const $$ = s => [...document.querySelectorAll(s)];
+const fait = (v, e) => !!etat[v + "-" + e];
+function maj() {
+  const n = [1, 2, 3, 4].filter(v => fait(v, 3));
+  document.getElementById("nb").textContent = n.length === 4 ? "Jour 2 fini !" : n.length + (n.length > 1 ? " postées" : " postée") + " sur 4";
+  $$(".suivi a").forEach((a, i) => { a.classList.toggle("ok", n.includes(i + 1)); a.setAttribute("aria-label", "Vidéo " + (i + 5) + (n.includes(i + 1) ? ", postée" : "")); });
+}
+$$(".cases").forEach(f => {
+  f.innerHTML = "<legend>Coche quand c'est fait</legend>" + ETAPES.map((t, e) => `<label><input type="checkbox" data-e="${e}">${t}</label>`).join("");
+  f.querySelectorAll("input").forEach(c => {
+    const k = f.dataset.v + "-" + c.dataset.e; c.checked = !!etat[k];
+    c.onchange = () => { etat[k] = c.checked; try { localStorage.setItem("j2", JSON.stringify(etat)); } catch {} maj(); };
+  });
+});
+async function copier(t) {
+  try { await navigator.clipboard.writeText(t); return true; } catch {}
+  const z = document.createElement("textarea"); z.value = t; z.style.cssText = "position:fixed;opacity:0"; document.body.append(z); z.select();
+  let ok = false; try { ok = document.execCommand("copy"); } catch {} z.remove(); return ok;
+}
+$$(".cop").forEach(b => b.onclick = async () => { b.textContent = await copier(b.dataset.t) ? "Copié" : "Copie à la main"; setTimeout(() => b.textContent = "Copier", 1800); });
+document.getElementById("envoi").onclick = async () => {
+  const t = "Jour 2\n" + TITRES.map((n, i) => { const d = [3, 2, 1, 0].find(e => fait(i + 1, e)); return `${i + 5}. ${n} : ${d === undefined ? "pas commencée" : ETAPES[d].toLowerCase()}`; }).join("\n"), m = document.getElementById("msg");
+  if (navigator.share) { try { await navigator.share({ text: t }); return; } catch (e) { if (e.name === "AbortError") return; } }
+  m.textContent = await copier(t) ? "Copié. Colle-le dans notre conversation." : t;
+};
+maj();
+</script>
+</body>
+</html>
