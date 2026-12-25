@@ -1,0 +1,15 @@
+ZIOOX - LES VOIX DU CLIENT
+
+30 fichiers, rangés par jour.
+.mp4 = appel en vidéo : lance-la en plein écran sur l'ordi.
+.mp3 = appel au téléphone : lance-la sur un 2e téléphone, haut-parleur.
+
+Après chaque phrase du client, il y a un silence : lis la réponse à ce moment-là.
+Le silence est trop court ? Mets pause.
+
+Pas de voix pour les vidéos 27, 28, 29, 30, 65, 66, 67, 68 et 74 : là, le client, c'est l'IA de Zioox.
+Pas de voix pour la vidéo 57 : là, il faut un vrai appel.
+
+Ces voix sont fabriquées par ordinateur. C'est un sketch : ne dis pas que c'est un vrai client, et floute le nom du commerce si on le voit.
+
+Voix française : SIWIS (CC BY 4.0). Voix anglaises : domaine public.
